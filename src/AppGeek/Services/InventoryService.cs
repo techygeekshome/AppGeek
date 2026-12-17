@@ -111,6 +111,16 @@ public sealed class InventoryService
                 continue;
             }
 
+            // winget cannot tell some products apart from the package they imitate, and would
+            // replace them with it. Never offer that "update".
+            var lookalike = LookalikePackages.Find(id, current);
+            if (lookalike is not null)
+            {
+                Log.Info($"Not offering {id} {available} for '{name}' {current}: " +
+                         $"this version is {lookalike.RealName}. {lookalike.Reason}.");
+                continue;
+            }
+
             var key = "id:" + id.ToLowerInvariant();
             if (_settings.IsIgnored(key)) continue;
 
