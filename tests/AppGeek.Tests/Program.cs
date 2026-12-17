@@ -8,6 +8,7 @@ using AppGeek.Tests;
 
 ScopeTests.Run();
 MatcherTests.Run();
+LookalikeTests.Run();
 ParserTests.Run();
 VersionTests.Run();
 WingetVersionTests.Run();

@@ -60,6 +60,17 @@ public static class PackageMatcher
                 continue;
             }
 
+            // A different product installed under the same identity (see LookalikePackages).
+            // Binding the ID would let an update replace it with the product it imitates.
+            var lookalike = LookalikePackages.Find(id, app.DisplayVersion);
+            if (lookalike is not null)
+            {
+                Log.Info($"Not matching '{app.DisplayName}' {app.DisplayVersion} to {id}: " +
+                         $"this version is {lookalike.RealName}. {lookalike.Reason}.");
+                rejected++;
+                continue;
+            }
+
             app.PackageId = id;
 
             // Only record a source winget actually named. Defaulting to "winget" made every
