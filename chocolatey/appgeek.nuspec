@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
   <metadata>
     <id>appgeek</id>
-    <version>1.1.4</version>
+    <version>1.1.5</version>
     <title>AppGeek</title>
     <authors>TechyGeeksHome</authors>
     <owners>techygeekshome</owners>
@@ -22,7 +22,7 @@ single command.
 
 Open source under GPL-3.0. The .NET 8 runtime is bundled, so there is nothing to install first.</description>
     <summary>Free installer and updater for Windows apps, built on winget</summary>
-    <releaseNotes>https://github.com/techygeekshome/AppGeek/releases/tag/v1.1.4</releaseNotes>
+    <releaseNotes>https://github.com/techygeekshome/AppGeek/releases/tag/v1.1.5</releaseNotes>
     <copyright>Copyright (c) 2026 TechyGeeksHome</copyright>
     <tags>appgeek winget updater installer package-manager apps windows foss admin</tags>
     <projectSourceUrl>https://github.com/techygeekshome/AppGeek</projectSourceUrl>
