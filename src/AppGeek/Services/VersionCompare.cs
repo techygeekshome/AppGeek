@@ -12,6 +12,20 @@ public static partial class VersionCompare
     [GeneratedRegex(@"\d+")]
     private static partial Regex Numbers();
 
+    [GeneratedRegex(@"\bv(\d+(?:\.\d+)+)\b", RegexOptions.IgnoreCase)]
+    private static partial Regex VersionInName();
+
+    /// <summary>
+    /// The version an app puts in its own name, such as "DiskGenius V6.3.0", or null. The "v" is
+    /// required: a bare number is as likely to be something else ("Tool for Windows 8.1").
+    /// </summary>
+    public static string? FromName(string? name)
+    {
+        if (string.IsNullOrWhiteSpace(name) || PackageMatcher.ContainsEllipsis(name)) return null;
+        var m = VersionInName().Match(name);
+        return m.Success ? m.Groups[1].Value : null;
+    }
+
     public static int Compare(string? a, string? b)
     {
         if (string.IsNullOrWhiteSpace(a) && string.IsNullOrWhiteSpace(b)) return 0;

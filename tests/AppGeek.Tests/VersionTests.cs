@@ -29,6 +29,13 @@ public static class VersionTests
         Check.That("an empty value is indefinite", VersionCompare.IsIndefinite("  "));
         Check.That("a real version is not indefinite", !VersionCompare.IsIndefinite("3.13.5"));
 
+        Check.Section("Versions written in the app's name");
+
+        Check.Equal("DiskGenius V6.3.0 is 6.3.0", "6.3.0", VersionCompare.FromName("DiskGenius V6.3.0"));
+        Check.Equal("a number without a v is not a version", null, VersionCompare.FromName("Tool for Windows 8.1"));
+        Check.Equal("a name winget cut short is not trusted", null, VersionCompare.FromName("DiskGenius V6.1\u2026"));
+        Check.Equal("no name, no version", null, VersionCompare.FromName(null));
+
         Check.Section("Same release? — build numbers formatted two different ways");
 
         // All three of these cost a correct match under exact comparison.
