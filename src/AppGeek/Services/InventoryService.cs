@@ -127,6 +127,18 @@ public sealed class InventoryService
             var match = installed.FirstOrDefault(a =>
                 string.Equals(a.PackageId, id, StringComparison.OrdinalIgnoreCase));
 
+            // Some installers record no version but put it in the app's name (issue #16).
+            if (VersionCompare.IsIndefinite(current) &&
+                (VersionCompare.FromName(match?.DisplayName) ?? VersionCompare.FromName(name)) is { } named)
+            {
+                if (!VersionCompare.IsNewer(available, named))
+                {
+                    Log.Info($"Not offering {id} {available}: '{name}' is already {named}.");
+                    continue;
+                }
+                current = named;
+            }
+
             var pin = _settings.FindPin(key);
             var source = row.Get(WingetColumn.Source);
 
