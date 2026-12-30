@@ -9,7 +9,7 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/AppGeek?label=version&color=4c9bff)](https://github.com/techygeekshome/AppGeek/releases)
 [![Platform](https://img.shields.io/badge/platform-Windows-0078d4)](#%EF%B8%8F-download--run)
 [![License](https://img.shields.io/badge/license-GPL--3.0-3fb950)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=appgeek)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
 [Download](#%EF%B8%8F-download--run) · [Features](#-what-it-does) · [Safety](#-what-it-will-not-do-to-your-machine) · [Build from source](#-build-from-source) · [License](#-license)
@@ -157,7 +157,7 @@ AppGeek is free and always will be. If it saved you an afternoon, you can [buy u
 
 ## 🐛 Support & contributing
 
-Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/AppGeek/issues) or [get in touch](https://techygeekshome.info/contact/).
+Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/AppGeek/issues) or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=appgeek).
 
 Pull requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) for how contributions are licensed and what is most useful. Anything touching the install path is held to a higher standard than the rest of the code, for the reasons above.
 
@@ -175,8 +175,8 @@ The AppGeek name, logo and TechyGeeksHome branding are not covered by that licen
 
 <div align="center">
 
-Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info)
+Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=appgeek)
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=appgeek) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
 
 </div>
