@@ -18,5 +18,6 @@ RegistryTextTests.Run();
 ScheduleTests.Run();
 PolicyTests.Run();
 Winget129Tests.Run();
+WebsiteTests.Run();
 
 return Check.Report();
