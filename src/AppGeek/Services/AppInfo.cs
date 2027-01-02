@@ -57,8 +57,10 @@ public static class AppInfo
 
     public static string VersionLine => $"Version {CurrentVersionText}  ·  {Publisher}";
 
-    public static void OpenUrl(string url)
+    /// <summary>Links to our own website also say which part of the app they are in.</summary>
+    public static void OpenUrl(string url, string place = "about")
     {
+        url = SiteLinks.Label(url, Name, place);
         try
         {
             Process.Start(new ProcessStartInfo(url) { UseShellExecute = true });

@@ -37,6 +37,7 @@
     <Compile Include="..\..\src\AppGeek\Services\RegistryText.cs"    Link="Linked\RegistryText.cs" />
     <Compile Include="..\..\src\AppGeek\Services\ScanProgress.cs"   Link="Linked\ScanProgress.cs" />
     <Compile Include="..\..\src\AppGeek\Services\SecurityRelevance.cs" Link="Linked\SecurityRelevance.cs" />
+    <Compile Include="..\..\src\AppGeek\Services\SiteLinks.cs"      Link="Linked\SiteLinks.cs" />
     <Compile Include="..\..\src\AppGeek\Services\VersionCompare.cs" Link="Linked\VersionCompare.cs" />
     <Compile Include="..\..\src\AppGeek\Services\WingetText.cs"     Link="Linked\WingetText.cs" />
     <Compile Include="..\..\src\AppGeek\Services\WingetVersion.cs"  Link="Linked\WingetVersion.cs" />

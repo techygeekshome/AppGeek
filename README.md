@@ -151,6 +151,15 @@ The project sets `EnableWindowsTargeting`, so it also builds on Linux and macOS 
 | `catalogue.json` | The published catalogue the app fetches for updates |
 | `tools/make-icon.py` | Generates the icon set from the brand tokens |
 
+## Guides and links to our website
+
+The **Guides** button lists five of our articles, and **See what's new** shows once after an update.
+The list is built in, and a page only opens in your browser when you click it. If you click a link to
+our website, the link says which app it came from, so we can count visits. It says nothing about you,
+and the app itself sends nothing.
+
+---
+
 ## ☕ Support
 
 AppGeek is free and always will be. If it saved you an afternoon, you can [buy us a coffee on Ko-fi](https://ko-fi.com/techygeekshome) — welcome, but never expected.

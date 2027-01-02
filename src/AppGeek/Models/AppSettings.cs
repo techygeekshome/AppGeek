@@ -58,5 +58,17 @@ public sealed class AppSettings
 
     // Housekeeping
     [JsonPropertyName("firstRunComplete")] public bool FirstRunComplete { get; set; }
+    [JsonPropertyName("lastVersion")] public string? LastVersion { get; set; }
+
+    /// <summary>
+    /// Notes the running version. True the first time an updated copy is opened, and never on a
+    /// first install. Versions before 1.2.0 kept no note, so a finished first run stands in for one.
+    /// </summary>
+    public bool JustUpdated(string current)
+    {
+        var updated = LastVersion is null ? FirstRunComplete : LastVersion != current;
+        LastVersion = current;
+        return updated;
+    }
     [JsonPropertyName("lastScanUtc")] public DateTime? LastScanUtc { get; set; }
 }

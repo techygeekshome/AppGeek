@@ -72,6 +72,10 @@
                                    Foreground="{StaticResource Amber}" HorizontalAlignment="Center" />
                     </Border>
 
+                    <Button x:Name="WhatsNewButton" Content="See what's new" Click="WhatsNew_Click" Visibility="Collapsed"
+                            HorizontalAlignment="Stretch" Padding="12,9" Margin="0,0,0,7" />
+                    <Button Content="Guides" Click="Guides_Click"
+                            HorizontalAlignment="Stretch" Padding="12,9" Margin="0,0,0,7" />
                     <Button Content="Check for updates" Command="{Binding CheckForUpdatesCommand}"
                             HorizontalAlignment="Stretch" Padding="12,9" Margin="0,0,0,7" />
                     <Button Content="{Binding AboutButtonLabel}" Command="{Binding ShowAboutCommand}"
